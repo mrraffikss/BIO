@@ -10,7 +10,7 @@
 ```
 
 <a href="https://git.io">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://demolab.com+👋🍎🦋;12+y.o.+Python-энтузиаст+и+вайбкодер;Брони+и+арчевод-новичок+:3" alt="Typing SVG" />
 </a>
 
 ![Просмотры профиля](https://komarev.com)
@@ -52,7 +52,7 @@
 
 <div align="center">
   <a href="https://youtube.com">
-    <img src="https://githubusercontent.com" alt="Cafeteria Song" />
+    <img src="music.svg" alt="Cafeteria Song" />
   </a>
 </div>
 
