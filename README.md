@@ -52,7 +52,7 @@
 
 <div align="center">
   <a href="https://youtube.com">
-    <img src="./music.svg" alt="Cafeteria Song" />
+    <img src="https://githubusercontent.com" alt="Cafeteria Song" />
   </a>
 </div>
 
@@ -72,7 +72,7 @@
 <div align="center">
 
 [![Telegram](https://shields.io)](https://t.me)
-[![YouTube](https://shields.io)](https://www.youtube.com/@Mrraffikss)
+[![YouTube](https://shields.io)](https://youtube.com)
 [![TikTok](https://shields.io)](https://tiktok.com)
 [![Steam](https://shields.io)](https://steamcommunity.com)
 ![Discord](https://shields.io)
