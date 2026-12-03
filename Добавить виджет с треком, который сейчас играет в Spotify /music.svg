@@ -1,0 +1,40 @@
+<svg width="450" height="100" viewBox="0 0 450 100" fill="none" xmlns="http://w3.org">
+  <rect width="450" height="100" rx="14" fill="#1e1e2e" stroke="#f59e0b" stroke-width="2"/>
+  
+  <!-- Иконка пластинки / яблока с бабочкой -->
+  <rect x="16" y="15" width="70" height="70" rx="10" fill="#2a2a3c"/>
+  <circle cx="51" cy="50" r="24" fill="#f59e0b"/>
+  <circle cx="51" cy="50" r="8" fill="#1e1e2e"/>
+  <circle cx="51" cy="50" r="3" fill="#fef08a"/>
+
+  <!-- Текст трека -->
+  <text x="102" y="34" fill="#fbbf24" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="bold" letter-spacing="1">
+    СЕЙЧАС ИГРАЕТ НА РЕПИТЕ 🍎🦋
+  </text>
+  <text x="102" y="57" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="bold">
+    Cafeteria Song (Helping Twilight)
+  </text>
+  <text x="102" y="77" fill="#a6adc8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">
+    My Little Pony: Equestria Girls
+  </text>
+
+  <!-- Анимированный эквалайзер -->
+  <g transform="translate(385, 32)">
+    <rect x="0" y="10" width="5" height="25" rx="2.5" fill="#f59e0b">
+      <animate attributeName="height" values="10;32;15;28;10" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="25;3;20;7;25" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="9" y="5" width="5" height="30" rx="2.5" fill="#fef08a">
+      <animate attributeName="height" values="28;12;35;16;28" dur="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="7;23;0;19;7" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="15" width="5" height="20" rx="2.5" fill="#f59e0b">
+      <animate attributeName="height" values="14;30;8;26;14" dur="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="21;5;27;9;21" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="27" y="8" width="5" height="27" rx="2.5" fill="#fef08a">
+      <animate attributeName="height" values="24;8;30;14;24" dur="1.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="11;27;5;21;11" dur="1.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
