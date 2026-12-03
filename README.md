@@ -9,19 +9,27 @@
  |_|  |_|_| \_\_| \_\/_/   \_\_|   |_|   |___|_|\_\____/|____/ 
 ```
 
-### Привет! Я mrraffiks 👋🍎🦋
-**12 y.o. Python-энтузиаст • Вайбкодер • Брони • Арчевод-новичок**
+### Привет! Я mrraffiks 👋
+**1🤫 y.o. Python-энтузиаст • Вайбкодер • Брони • Арчевод-новичок**
 
 </div>
 
 ---
 
-### 🎧 Мой гимн
+### 🎵 Мой гимн (На репите 24/7)
 
 <div align="center">
-  <a href="https://youtube.com">
-    <img src="https://githubusercontent.com" alt="Cafeteria Song" width="450">
-  </a>
+
+> *«Вместе мы победим, вместе мы всё сможем!»* 🍎🦋
+
+<a href="https://music.apple.com/ru/album/cafeteria-song-from-my-little-pony-equestria-girls-single/1598585753">
+  <img src="https://githubusercontent.com" alt="Cafeteria Song — Apple Music" width="460">
+</a>
+
+| Трек | Исполнитель | Где послушать |
+| :---: | :---: | :---: |
+| **Cafeteria Song** *(My Little Pony: Equestria Girls)* | Geek Music | [**▶ Открыть в Apple Music**](https://music.apple.com/ru/album/cafeteria-song-from-my-little-pony-equestria-girls-single/1598585753) |
+
 </div>
 
 ---
@@ -49,7 +57,7 @@
 
 <div align="center">
 
-[**Telegram (`@bigmakqq`)**](https://t.me) • [**YouTube (`@Mrraffikss`)**](https://youtube.com) • [**TikTok (`@mrraffiks`)**](https://tiktok.com) • [**Steam (`Mrraffiks_OFFICAL`)**](https://steamcommunity.com) • **Discord: `mrraffiks`**
+[**Telegram (`@bigmakqq`)**](https://t.me) • [**YouTube (`@Mrraffikss`)**](https://www.youtube.com/@Mrraffikss) • [**TikTok (`@mrraffiks`)**](https://tiktok.com) • [**Steam (`Mrraffiks_OFFICAL`)**](https://steamcommunity.com) • **Discord: `mrraffiks`**
 
 </div>
 
