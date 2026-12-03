@@ -9,42 +9,10 @@
  |_|  |_|_| \_\_| \_\/_/   \_\_|   |_|   |___|_|\_\____/|____/ 
 ```
 
-<a href="https://git.io">
-  <img src="https://demolab.com+👋🍎🦋;12+y.o.+Python-энтузиаст+и+вайбкодер;Брони+и+арчевод-новичок+:3" alt="Typing SVG" />
-</a>
-
-![Просмотры профиля](https://komarev.com)
+### Привет! Я mrraffiks 👋🍎🦋
+**12 y.o. Python-энтузиаст • Вайбкодер • Брони • Арчевод-новичок**
 
 </div>
-
----
-
-### 🚀 Чем я занимаюсь
-* 🌐 **Делаю веб-проекты** — создаю сайты (например, платформу по DDNet) и деплою всё это через Cloudflare и Render.
-* 🐧 **Осваиваю Linux** — сижу на Arch Linux (KDE Plasma) и периодически борюсь с Ubuntu.
-
----
-
-### 🛠 Мой стек и железо
-
-**Код, ИИ и инструменты:**
-
-![Python](https://shields.io)
-![YAML](https://shields.io)
-![VS Code](https://shields.io)
-![Arch Linux](https://shields.io)
-![KDE Plasma](https://shields.io)
-![Cloudflare](https://shields.io)
-
-* **Дополнительно:** `Cursor` `uv` `Claude / Gemini API` `ADB`
-* **Железо:** Ноутбук Acer Aspire 3 (Ryzen 3 3200U, Vega 3) + классическая гитара с Эпплджек 🎸
-
----
-
-### 🎮 Игры и вайб
-* **Любимые персонажи:** Applejack 🍎 и Fluttershy 🦋 *(Лучшие пони, без вариантов)*
-* **Во что играю:** Minecraft, CS2 (только Mirage, только мид, 4:3 на 800x600), DDNet, Roblox.
-* **Что в наушниках:** Урал Гайсин и madk1d перед каткой, а в свободное время сам учусь играть на гитаре.
 
 ---
 
@@ -52,18 +20,28 @@
 
 <div align="center">
   <a href="https://youtube.com">
-    <img src="music.svg" alt="Cafeteria Song" />
+    <img src="https://githubusercontent.com" alt="Cafeteria Song" width="450">
   </a>
 </div>
 
 ---
 
-### 📊 Статистика GitHub
+### 🚀 Чем я занимаюсь и на чём сижу
 
-<div align="center">
-  <img src="https://vercel.app" alt="Статистика mrraffikss" height="165" />
-  <img src="https://vercel.app" alt="Топ языков" height="165" />
-</div>
+| Направление | Детали |
+| :--- | :--- |
+| 🌐 **Веб-проекты** | Делаю сайты (например, платформу по DDNet), деплою через **Cloudflare** и **Render** |
+| 🐧 **Система** | Сижу на **Arch Linux (KDE Plasma)**, периодически воюю с Ubuntu |
+| 💻 **Код и ИИ** | `Python` • `YAML` • `VS Code` • `Cursor` • `uv` • `Claude / Gemini API` • `ADB` |
+| 🖥️ **Железо** | Ноутбук Acer Aspire 3 (Ryzen 3 3200U, Vega 3) + классическая гитара с Эпплджек 🎸 |
+
+---
+
+### 🎮 Игры и вайб
+
+* **Любимые пони:** **Applejack** 🍎 и **Fluttershy** 🦋 *(лучшие, без вариантов)*
+* **Во что играю:** `Minecraft` • `CS2` *(только Mirage, только мид, 4:3 на 800x600)* • `DDNet` • `Roblox`
+* **В наушниках:** Урал Гайсин и madk1d перед каткой, а в свободное время учусь играть на гитаре.
 
 ---
 
@@ -71,15 +49,12 @@
 
 <div align="center">
 
-[![Telegram](https://shields.io)](https://t.me)
-[![YouTube](https://shields.io)](https://youtube.com)
-[![TikTok](https://shields.io)](https://tiktok.com)
-[![Steam](https://shields.io)](https://steamcommunity.com)
-![Discord](https://shields.io)
+[**Telegram (`@bigmakqq`)**](https://t.me) • [**YouTube (`@Mrraffikss`)**](https://youtube.com) • [**TikTok (`@mrraffiks`)**](https://tiktok.com) • [**Steam (`Mrraffiks_OFFICAL`)**](https://steamcommunity.com) • **Discord: `mrraffiks`**
 
 </div>
 
 ---
+
 <div align="center">
-  <i>Сделано с любовью к коду, вайбкодингу, яблокам и бабочкам :3</i>
+  <sub>Сделано с любовью к коду, вайбкодингу, яблокам и бабочкам :3</sub>
 </div>
